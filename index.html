@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AsisteDigital | Tu guía en marketing digital</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-800 font-sans">
+
+  <!-- Hero Section -->
+  <section class="relative bg-cover bg-center h-screen" style="background-image: url('https://img.freepik.com/foto-gratis/linda-mujer-joven-estudiante-dama-negocios-mostrando-pulgares-arriba-bien-hecho-sentado-cafeteria-al-aire-libre-terraza-portatil-vistiendo-ropa-elegante-rosa_10216030.htm');">
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+    <div class="relative z-10 flex flex-col items-center justify-center h-full text-center px-6">
+      <h1 class="text-4xl md:text-6xl font-bold text-white mb-4">Impulsa tu negocio con AsisteDigital</h1>
+      <p class="text-lg md:text-xl text-white mb-6">Acompañamiento personalizado para microempresas y negocios tradicionales</p>
+      <a href="#contacto" class="bg-pink-500 hover:bg-pink-600 text-white font-semibold py-3 px-6 rounded-full transition">Quiero mejorar mi presencia online</a>
+    </div>
+  </section>
+
+  <!-- Sobre el servicio -->
+  <section class="py-16 px-6 md:px-20 bg-gray-50">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-4">¿Qué es AsisteDigital?</h2>
+      <p class="text-lg text-gray-700 mb-8">Un profesional te guía paso a paso para crear tu presencia online, configurar herramientas clave como Google Business, WhatsApp Business y una mini-web, generar contenido simple y mostrar resultados tangibles rápidamente.</p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <img src="https://img.freepik.com/foto-gratis/gente-negocios-trabajando-computadora-portatil_2827142.htm" alt="Negocios trabajando" class="rounded-lg shadow-md">
+        <img src="https://img.freepik.com/foto-gratis/mujer-mayor-disfrutando-redes-sociales-navegando-tableta_15846328.htm" alt="Mujer mayor usando tecnología" class="rounded-lg shadow-md">
+      </div>
+    </div>
+  </section>
+
+  <!-- Beneficios -->
+  <section class="py-16 px-6 md:px-20">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">Beneficios para tu negocio</h2>
+      <ul class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left text-lg text-gray-700">
+        <li>✅ Presencia online profesional sin complicaciones</li>
+        <li>✅ Acompañamiento humano y personalizado</li>
+        <li>✅ Resultados visibles desde el primer mes</li>
+        <li>✅ Herramientas digitales configuradas por expertos</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Testimonios visuales -->
+  <section class="py-16 px-6 md:px-20 bg-gray-100">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold mb-6">Historias reales</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <img src="https://img.freepik.com/foto-gratis/mujer-independiente-confiada-alegre-sienta-computadora-portatil-su-oficina-loft_416763463.htm" alt="Emprendedora feliz" class="rounded-lg shadow-md">
+        <img src="https://img.freepik.com/foto-gratis/anciano-laptop-al-aire-libre-ciudad_15000549.htm" alt="Senior usando laptop" class="rounded-lg shadow-md">
+        <img src="https://img.freepik.com/foto-gratis/linda-mujer-joven-estudiante-dama-negocios-mostrando-pulgares-arriba-bien-hecho-sentado-cafeteria-al-aire-libre-terraza-portatil-vistiendo-ropa-elegante-rosa_10216030.htm" alt="Pulgar arriba" class="rounded-lg shadow-md">
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario de contacto -->
+  <section id="contacto" class="py-16 px-6 md:px-20">
+    <div class="max-w-2xl mx-auto bg-white shadow-lg rounded-lg p-8">
+      <h2 class="text-2xl font-bold mb-6 text-center">Contáctanos</h2>
+      <form action="AQUÍ_VA_EL_ENDPOINT_DEL_FORMULARIO" method="POST" class="space-y-4">
+        <div>
+          <label for="nombre" class="block text-sm font-medium text-gray-700">Nombre</label>
+          <input type="text" id="nombre" name="nombre" required class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-pink-500 focus:border-pink-500">
+        </div>
+        <div>
+          <label for="email" class="block text-sm font-medium text-gray-700">Correo electrónico</label>
+          <input type="email" id="email" name="email" required class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-pink-500 focus:border-pink-500">
+        </div>
+        <div>
+          <label for="mensaje" class="block text-sm font-medium text-gray-700">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" required class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:ring-pink-500 focus:border-pink-500"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-pink-500 hover:bg-pink-600 text-white font-semibold py-3 px-6 rounded-md transition">Enviar mensaje</button>
+      </form>
+      <p class="mt-4 text-center text-sm text-gray-500">O escríbenos directamente a <a href="mailto:hola@asistedigital.com" class="text-pink-600 font-medium">hola@asistedigital.com</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-6 text-center">
+    <p>&copy; 2025 AsisteDigital. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
